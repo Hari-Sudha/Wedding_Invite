@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sravani &amp; Hari Krishnan – Wedding</title>
 <meta name="claude:search" content="Animated digital wedding invitation for Sravani (Sudha) and Hari Krishnan, 13 December 2026, Visakhapatnam. Tap-to-enter opening, photo hero, live countdown, falling petals, venue map link. Maroon and gold Telugu-style invite.">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Mukta:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Dancing+Script&family=Mukta:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#2a1c1a;--card:#35241f;--ink:#f3e6c8;--maroon:#f0a3ad;--gold:#f2b81f;--muted:#cdbf9f;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 
@@ -42,7 +42,7 @@ h1 small{display:block;font:italic 500 .45em "Cormorant Garamond",serif;color:va
 h2{font-size:2.1rem;margin-bottom:14px}
 h2::after{content:"";display:block;width:0;height:2px;margin:10px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent);transition:width 1.2s .3s}
 .in h2::after{width:140px}
-.calligraphy{font-family:"Great Vibes","Segoe Script",cursive;font-size:1.9rem;font-weight:400;color:var(--gold);display:inline-block;line-height:1.25}.lede{max-width:34em;margin:0 auto;color:var(--muted)}
+.calligraphy{font-family:"Dancing Script","Segoe Script",cursive;font-size:1.9rem;font-weight:400;color:var(--gold);display:inline-block;line-height:1.25}.signoff{font-family:"Dancing Script","Segoe Script",cursive;font-size:clamp(1.35rem,4.5vw,1.8rem);font-weight:600;line-height:1.5}.lede{max-width:34em;margin:0 auto;color:var(--muted)}
 .card{background:var(--card);border:1px solid var(--gold);border-radius:16px;padding:24px 18px;margin:14px 0;box-shadow:0 8px 30px color-mix(in srgb,var(--maroon) 14%,transparent);transition:transform .4s,box-shadow .4s}
 .card:hover{transform:translateY(-4px);box-shadow:0 16px 40px color-mix(in srgb,var(--maroon) 28%,transparent)}
 .rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*120ms)}
@@ -53,7 +53,7 @@ h2::after{content:"";display:block;width:0;height:2px;margin:10px auto 0;backgro
 #cd b.tick{animation:tick .5s}@keyframes tick{40%{transform:translateY(-6px) scale(1.15);color:var(--gold)}}
 #cd small{font-size:.8rem;color:var(--muted)}
 .btn{display:inline-block;margin-top:14px;padding:11px 28px;border-radius:999px;background:var(--maroon);color:var(--card);text-decoration:none;font-weight:500;position:relative;overflow:hidden;transition:transform .3s}
-.btn:hover{transform:scale(1.06)}.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.45) 50%,transparent 65%) -120% 0/200% 100% no-repeat;animation:shine2 3.5s infinite}
+.btn:hover{transform:scale(1.06)}.live-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:max-content;max-width:100%;margin:14px auto 0;background:var(--card);color:#fff!important;font-weight:600;text-shadow:0 1px 2px rgba(0,0,0,.55);border:1px solid var(--gold)}.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.45) 50%,transparent 65%) -120% 0/200% 100% no-repeat;animation:shine2 3.5s infinite}
 @keyframes shine2{to{background-position:120% 0}}
 .btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 
@@ -62,13 +62,14 @@ h2::after{content:"";display:block;width:0;height:2px;margin:10px auto 0;backgro
 footer{padding-top:34px;color:var(--muted);font-size:.95rem}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.ch{opacity:1;transform:none}#petals{display:none}}
 
-#bg{position:fixed;inset:0;z-index:-2;background:center/cover no-repeat;opacity:.3;transform:scale(1.08);transition:transform 2.5s ease,opacity .4s ease}
+#bg{position:fixed;inset:0;z-index:-2;background:center/cover no-repeat;opacity:.5;transform:scale(1.08);transition:transform 2.5s ease,opacity .4s ease}
 #bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,8,10,.78),rgba(28,12,16,.7) 50%,rgba(18,8,10,.85))}
 body.lock #bg{transform:scale(1.2)}
 .card,#cd div{background:rgba(42,28,26,.62);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-.btn{color:#2a1c1a}
+
 
 .photo{display:none}section.hero{padding-top:70px}
+ .live-btn::after{display:none}
 </style></head>
 <body class="lock">
 <div id="prog"></div><div id="bg" aria-hidden="true"></div><canvas id="petals" aria-hidden="true"></canvas>
@@ -87,7 +88,7 @@ body.lock #bg{transform:scale(1.2)}
 
 <section>
 <h2 class="rv">The families</h2>
-<p class="lede rv" style="--i:1">Sri Unnikrishnan and Smt. Usha cordially invite your gracious presence, with family and friends, on the auspicious occasion of the marriage of their son Hari.<br><em class="calligraphy">along with</em><br>Brahma Sri Markonda Eswara Rao and Smt. Ratna Kumari, who cordially invite you to celebrate the marriage of their youngest daughter.</p>
+<p class="lede rv" style="--i:1">Sri Unnikrishnan and Smt. Usha,<br><em class="calligraphy">along with</em><br>Brahma Sri Markonda Eswara Rao and Smt. Ratna Kumari, cordially invite you, your family and friends, to celebrate the marriage of Hari Krishnan and Sravani (Sudha).</p>
 <!-- Temporarily hidden: couple names card in The families section. Remove these comment markers to restore it.
 <div class="card rv" style="--i:2"><div class="big"><strong>Sravani (Sudha)</strong></div><div class="serif" style="font-style:italic;font-size:1.3rem;margin:4px 0"><em>with</em></div><div class="big"><strong>Hari Krishnan</strong></div></div>
 -->
@@ -115,10 +116,11 @@ body.lock #bg{transform:scale(1.2)}
 <p class="big rv" style="margin:0;color:var(--gold);--i:2">4:00 pm onwards</p>
 <p class="rv" style="--i:3">Vadakkadathu Thazhathil<br>Nedumoncave P.O, Kollam<br>Keralam</p>
 <a class="btn rv" style="--i:4" href="https://goo.gl/maps/f2Y4ypoJddtaPRhg6?g_st=aw" target="_blank" rel="noopener">Open in Maps</a>
+<a class="btn live-btn rv" style="--i:5;color:#fff!important" href="https://www.youtube.com/live/aMPb8HNthWw?feature=share" target="_blank" rel="noopener"><svg aria-hidden="true" width="24" height="18" viewBox="0 0 24 18"><path fill="#ff0033" d="M23.5 3.1a3 3 0 0 0-2.1-2.1C19.5.5 12 .5 12 .5s-7.5 0-9.4.5A3 3 0 0 0 .5 3.1 31 31 0 0 0 0 9s0 4 .5 5.9a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 9s0-4-.5-5.9"/><path fill="#fff" d="M9.6 12.8 15.8 9 9.6 5.2z"/></svg>Watch Live</a>
 </section>
 
 <footer class="rv">
-<p class="serif" style="font-size:1.4rem">With Regards Anjana krishna , Binukrishnan and Devanand<br>Sravanthi, Nani and Nakshathra</p>
+<p class="signoff">With Regards Anjana krishna , Binukrishnan and Devanand<br>Sravanthi, Nani and Nakshathra</p>
 
 </footer>
 </div>
